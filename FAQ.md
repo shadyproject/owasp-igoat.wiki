@@ -4,14 +4,16 @@ I'll maintain a list of the most frequently asked questions (and answers) here.
 #Details
 
 ##Frequently Asked Questions
----
+
 Q1: Do I need to be an Apple iOS Developer to use iGoat?
 
 A1: No, you don't! You can get Xcode for free from the Mac App Store, and run it entirely for free via the iPhone Simulator (included with Xcode). Of course, if you want to run iGoat on a physical iOS device, you'll need to sign up for Apple's iOS Developer program, but that is NOT required.
+
 ---
 Q2: I keep getting "server errors" when I run the Authentication exercise. What's up with that?
 
 A2: Two of iGoat's exercises, Authentication and Server Communications, require a server component. The server is included in the ~igoat/server directory. You'll need to run the server prior to being able to perform the exercises. The server is a very (!) lightweight service, written in Ruby, and it runs on a stock Mac. You will, however, need to install a couple of Ruby Gems -- see the README in the server folder for info.
+
 ---
 Q3: How do I get involved with the iGoat project?
 
